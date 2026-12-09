@@ -1,10 +1,10 @@
 {
   "cursor": {
     "anchor": "2026-12-09",
-    "index": 152
+    "index": 182
   },
   "initialized": true,
-  "last_success": "2026-12-09T15:18:35+09:00",
+  "last_success": "2026-12-09T15:20:35+09:00",
   "scopes": {
     "1001:2026-12-07": true,
     "1001:2026-12-08": true,
@@ -1898,6 +1898,10 @@
     "9132:2027-01-05": true
   },
   "shows": {
+    "082e71125214d5a0166497c77a86d3c9d28f17ae5cf7a4f88b1b5d70c4a4f99f": {
+      "day": "2026-12-13",
+      "status": "seen"
+    },
     "2aaccf3ea17325863a395c64510582cf3240b9fb0e197542c722f91a4e0718f2": {
       "day": "2026-12-12",
       "status": "sent"
@@ -1929,6 +1933,10 @@
     "ca3924febb22928acd71519f0cbe627f59cdb4cc2a7eb7824115a859bd22879f": {
       "day": "2026-12-12",
       "status": "sent"
+    },
+    "de1ba6b06fdea3243b2b1823a51e647ddde69d9fd3142dc1ffc670858de7baca": {
+      "day": "2026-12-13",
+      "status": "seen"
     }
   },
   "version": 1,
